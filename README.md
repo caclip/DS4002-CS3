@@ -1,6 +1,7 @@
 # Case Study: When Should My Parents Sell?
 
 **Class:** DS 4002 at the University of Virginia
+
 **Creator:** Caroline Clippinger
 
 ## Contents of This Repository
@@ -9,6 +10,7 @@ This repository holds the data and code for the Cast Study. You will clean downl
 
 - `DATA/` holds the instructions for downloading the raw data, the final monthly series for analysis, and the data's metadata.
 - `SCRIPTS/` holds the Python notebook that cleans the data and the R Markdown file for analysis.
+- `RESOURCES/` holds helpful files to read before starting the case study.
 
 ## Section 1: Software and Platform
 
