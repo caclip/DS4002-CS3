@@ -84,9 +84,9 @@ project2/
 │           ├── unnamed-chunk-10-1.png
 │           └── unnamed-chunk-11-1.png
 └── RESOURCES/
-    ├── sarima_in_real_estate.pdf              # Article about using SARIMA and other forecasting
-    |                                          #   models with real-estate data.
-    └── sarima_in_R.png                        # Basic guide to SARIMA analysis in R
+    ├── sarima_in_real_estate.pdf      # Article about using SARIMA and other forecasting
+    |                                  #   models with real-estate data.
+    └── sarima_in_R.png                # Basic guide to SARIMA analysis in R
 ```
 
 ## Section 3: Instructions for Reproducing Our Results
