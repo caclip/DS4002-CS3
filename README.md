@@ -16,7 +16,7 @@ This repository holds the data and code for the Cast Study. You will clean downl
 
 **Software**
 - Python 3 (run in Google Colab) for downloading, cleaning, and aggregating the data
-- R 4.5.3 (run in RStudio) for the SARIMA analysis
+- R 4.6.1 (run in RStudio) for the SARIMA analysis
 
 **Python packages**
 
